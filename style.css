@@ -166,17 +166,14 @@ section{
             .monogram{
                 border: 1px solid rgba(208, 10, 135, 0.614);
                 border-radius:16px;
-                text-align:center;
                 width:100%;
                 aspect-ratio:1.08;
                 display:grid;
                 place-items:center;
                 margin: 22px 0;
-                font-family:roboto,arial;
-                font-weight:bold;
-                font-size:88px;
-                color:rgba(75, 239, 185, 0.871);
-                letter-spacing:-8px;
+            }
+            .monogram img{
+                width:100%;
             }
             .mini-meta{
                 display:flex;
@@ -297,6 +294,7 @@ section{
             .attributes{
                 display:flex;
                 justify-content:start;
+                align-items:center;
                 gap:12px;
             }
             .attributes span{
@@ -338,6 +336,9 @@ section{
                 color: var(--accent);
                 font-size: 64px;
                 font-weight: 800;
+                text-align:center;
+                padding-left:12px;
+                padding-right:12px;
                 font-family: "DM Mono", monospace;
                 letter-spacing: -1.6px;
 }
